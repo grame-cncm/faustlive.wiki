@@ -5,6 +5,6 @@ Release guidelines
 
 - Be sure to merge latest version of the Faust libraries.
 
-- Create a tag (like release-2.5.6). 
+- Create a tag (like **release-2.5.6**). 
 
 - Merge back on the master branch.
