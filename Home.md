@@ -1,4 +1,5 @@
 Welcome to the FaustLive wiki!
+=============================
 
 Content
 -------
