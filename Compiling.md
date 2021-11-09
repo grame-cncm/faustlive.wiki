@@ -1,12 +1,12 @@
 
-### On mcOS and Linux
+### On macOS and Linux
 
 In Build folder:
 
     make
 
 
-###
+### On Windows
 
 In Build folder:
 
