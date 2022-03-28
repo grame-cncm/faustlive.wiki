@@ -18,5 +18,7 @@ Release guidelines
 - on macOS, use `Build/make`
 
 - on Windows (using Parallels VM), use `Build/make`:
+
 > suppress old Faust release
+
 > install the Faust release (for all users)
