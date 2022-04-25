@@ -29,7 +29,7 @@ Release guidelines
 
 > in command menu: Invite de commande 2017 « VS natif X64 » (see [case 2](https://fr.minotauromaquia.com/blog/command-prompt/2018-05-06-3-ways-to-open-the-command-prompt-in-windows.html))
 
->  in Build use `make Make.bat package win64 2017`
+>  in Build folder use `Make.bat package win64 2017`
 
 ### Finishing
 
