@@ -23,6 +23,8 @@ Release guidelines
 
 - on Windows (using Parallels VM):
 
+> be sure to synchronise the submodules (using "Submodule update" when synchronising with Tortoise Git).
+
 > suppress old Faust release
 
 > install the Faust release (for all users)
