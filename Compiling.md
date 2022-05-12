@@ -10,4 +10,4 @@ In Build folder:
 
 In Build folder:
 
-    ./Make.bat package
+    ./Make.bat package win64 2017
