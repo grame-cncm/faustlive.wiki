@@ -12,23 +12,19 @@ Release guidelines
 ### Preparing
 
 - a release is prepared from the dev branch
-
+- une the 'version' tool to raise version number
 - the 'APP_VERSION' flag in `Build/CMakeLists.txt` has to be raised with each release to create a new FaustLive-CurrentSession-XX cache folder
-
 - [create a tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (like **2.5.6-rc1**) each time needed, and use the **2.5.6** tag for the final version 
 
 ### Building packages
 
 - on macOS, use `Build/make`
-
 - on Windows (using Parallels VM):
 
 > be sure to synchronise the submodules (using "Submodule update" when synchronising with Tortoise Git).
 
 > suppress old Faust release
-
 > install the Faust release (for all users)
-
 > in command menu: Invite de commande 2017 « VS natif X64 » (see [case 2](https://fr.minotauromaquia.com/blog/command-prompt/2018-05-06-3-ways-to-open-the-command-prompt-in-windows.html))
 
 >  in Build folder use `Make.bat package win64 2017`
