@@ -31,4 +31,4 @@ Release guidelines
 
 ### Finishing
 
-- merge back on the master branch
+- merge back the `dev` branch on the `master` branch
