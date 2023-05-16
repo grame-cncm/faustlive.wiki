@@ -16,7 +16,7 @@ Release guidelines
 - the 'APP_VERSION' flag in `Build/CMakeLists.txt` has to be raised with each release to create a new FaustLive-CurrentSession-XX cache folder
 - [create a tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (like **2.5.6-rc1**) each time needed, and use the **2.5.6** tag for the final version 
 
-### Building packages
+### Building packages (obsolete since may 2023)
 
 - on macOS, use `Build/make`
 - on Windows (using Parallels VM):
@@ -31,7 +31,7 @@ Release guidelines
 
 ### Building packages (may 2023)
 
-- the realise is now build using the [all.yml](https://github.com/grame-cncm/faustlive/blob/master/.github/workflows/all.yml) action. The links to access LLVM and Faust binaries packages will have to be adjusted.
+- the release is now built using the [all.yml](https://github.com/grame-cncm/faustlive/blob/master/.github/workflows/all.yml) GitHub action. The links to access LLVM and Faust binaries packages will have to be adjusted.
 
 ### Finishing
 
