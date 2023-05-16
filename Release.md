@@ -29,6 +29,10 @@ Release guidelines
 
 >  in Build folder use `Make.bat package win64 2017`
 
+### Building packages (may 2023)
+
+- the realise is now build using the [all.yml](https://github.com/grame-cncm/faustlive/blob/master/.github/workflows/all.yml) action. The links to access LLVM and Faust binaries packages will have to be adjusted.
+
 ### Finishing
 
 - merge back the `dev` branch on the `master` branch
