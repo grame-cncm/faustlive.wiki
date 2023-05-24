@@ -11,7 +11,7 @@ Release guidelines
 
 ### Preparing
 
-- a release is prepared from the dev branch
+- a release is prepared from the master branch
 - use the `version` tool to raise version number
 - the 'APP_VERSION' flag in `Build/CMakeLists.txt` has to be raised with each release to create a new FaustLive-CurrentSession-XX cache folder
 - [create a tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (like **2.5.6-rc1**) each time needed, and use the **2.5.6** tag for the final version 
@@ -32,7 +32,3 @@ Release guidelines
 ### Building packages (may 2023)
 
 - the release is now built using the [all.yml](https://github.com/grame-cncm/faustlive/blob/master/.github/workflows/all.yml) GitHub action. The links to access LLVM and Faust binaries packages will have to be adjusted.
-
-### Finishing
-
-- merge back the `dev` branch on the `master` branch
