@@ -31,4 +31,4 @@ Release guidelines
 
 ### Building packages (may 2023)
 
-- the release is now built using the [all.yml](https://github.com/grame-cncm/faustlive/blob/master/.github/workflows/all.yml) GitHub action. The links to access LLVM and Faust binaries packages will have to be adjusted.
+- the release is now built using the [all.yml](https://github.com/grame-cncm/faustlive/blob/master/.github/workflows/all.yml) GitHub action. The `FAUSTLIVE_VERSION` variable has to be updated, the links to access LLVM and Faust binaries packages will have to be adjusted.
