@@ -14,6 +14,7 @@ Release guidelines
 - a release is prepared from the master branch
 - use the `version` tool to raise version number
 - the 'APP_VERSION' flag in `Build/CMakeLists.txt` has to be raised with each release to create a new FaustLive-CurrentSession-XX cache folder
+- update [changelog.txt](https://github.com/grame-cncm/faustlive/blob/master/changelog.txt) file
 - [create a tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (like **2.5.6-rc1**) each time needed, and use the **2.5.6** tag for the final version 
 
 ### Building packages (obsolete since may 2023)
