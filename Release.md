@@ -17,7 +17,7 @@ Release guidelines
 - update [changelog.txt](https://github.com/grame-cncm/faustlive/blob/master/changelog.txt) file
 - [create a tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) (like **2.5.6-rc1**) each time needed, and use the **2.5.6** tag for the final version 
 
-### Building packages (obsolete since may 2023)
+### Building packages (before may 2023)
 
 - on macOS, use `Build/make`
 - on Windows (using Parallels VM):
