@@ -34,4 +34,13 @@ Release guidelines
 
 - the Windows release is now built using the [all.yml](https://github.com/grame-cncm/faustlive/blob/master/.github/workflows/all.yml) GitHub action. The `FAUSTLIVE_VERSION` variable has to be updated, the links to access LLVM and Faust binaries packages will have to be adjusted.
 - since it is not yet codesigned/notarized, a x86-64 macOS version has to be manually built, to be used with Rosetta on Apple Silicon. 
+- the `Build/CMakeLists.txt`file has to be edited for compilation on Intel 10.13:
+
+```
+ if(APPLE)
+-       set (OSXTARGET 11)
++       set (OSXTARGET 10.11)
+        set (CMAKE_C++_FLAGS -mmacosx-version-min=${OSXTARGET})
+        set (CMAKE_LDFLAGS -mmacosx-version-min=${OSXTARGET})
+```
 - and the `FaustLive-x.y.z.tar.gz` file has to be manually built (using `make dist`) and uploaded.
