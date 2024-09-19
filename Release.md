@@ -33,7 +33,7 @@ Release guidelines
 ### Building packages (since may 2023)
 
 - the Windows release is now built using the [all.yml](https://github.com/grame-cncm/faustlive/blob/master/.github/workflows/all.yml) GitHub action. The `FAUSTLIVE_VERSION` variable has to be updated, the links to access LLVM and Faust binaries packages will have to be adjusted.
-- since it is not yet codesigned/notarized, a x86-64 macOS version has to be manually built using `make deploy`, to be used with Rosetta on Apple Silicon. 
+- since it is not yet codesigned/notarized, a x86-64 macOS version has to be manually built using `make package`, to be used with Rosetta on Apple Silicon. 
 - the `Build/CMakeLists.txt`file has to be edited for compilation on Intel 10.13:
 
 ```
